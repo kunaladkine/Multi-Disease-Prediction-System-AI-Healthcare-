@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div class="bg-white border rounded-lg p-10 text-center">
+
+  <h2 class="text-3xl font-semibold mb-4">
+    Multi Disease Prediction System
+  </h2>
+
+  <p class="text-gray-500 mb-10">
+    Predict health risks early using Machine Learning
+  </p>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+    <a href="/diabetes" class="border rounded-lg p-6 hover:bg-gray-50">
+      <h3 class="font-medium">Diabetes Prediction</h3>
+      <p class="text-sm text-gray-500">PIMA Dataset</p>
+    </a>
+
+    <a href="/heart" class="border rounded-lg p-6 hover:bg-gray-50">
+      <h3 class="font-medium">Heart Disease Prediction</h3>
+      <p class="text-sm text-gray-500">UCI Dataset</p>
+    </a>
+
+    <a href="/liver" class="border rounded-lg p-6 hover:bg-gray-50">
+      <h3 class="font-medium">Liver Disease Prediction</h3>
+      <p class="text-sm text-gray-500">Indian Liver Dataset</p>
+    </a>
+
+  </div>
+
+</div>
+{% endblock %}

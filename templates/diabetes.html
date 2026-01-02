@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Diabetes Prediction{% endblock %}
+
+{% block content %}
+<div class="max-w-xl mx-auto bg-white border rounded-lg p-8">
+
+  <h2 class="text-xl font-semibold mb-6 text-center">Diabetes Prediction</h2>
+
+  <form method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+    <input type="number" name="Pregnancies" placeholder="Pregnancies" class="border px-3 py-2 rounded" required>
+    <input type="number" name="Glucose" placeholder="Glucose Level" class="border px-3 py-2 rounded" required>
+    <input type="number" name="BloodPressure" placeholder="Blood Pressure" class="border px-3 py-2 rounded" required>
+    <input type="number" name="SkinThickness" placeholder="Skin Thickness" class="border px-3 py-2 rounded" required>
+    <input type="number" name="Insulin" placeholder="Insulin Level" class="border px-3 py-2 rounded" required>
+    <input type="number" step="0.1" name="BMI" placeholder="BMI" class="border px-3 py-2 rounded" required>
+    <input type="number" step="0.001" name="DiabetesPedigreeFunction" placeholder="Diabetes Pedigree Function" class="border px-3 py-2 rounded" required>
+    <input type="number" name="Age" placeholder="Age" class="border px-3 py-2 rounded" required>
+
+    <button class="md:col-span-2 bg-black text-white py-2 rounded hover:bg-gray-800">
+      Predict Diabetes
+    </button>
+
+  </form>
+</div>
+{% endblock %}

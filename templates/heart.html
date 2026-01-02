@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Heart Disease Prediction{% endblock %}
+
+{% block content %}
+<div class="max-w-xl mx-auto bg-white border rounded-lg p-8">
+
+  <h2 class="text-xl font-semibold mb-6 text-center">Heart Disease Prediction</h2>
+
+  <form method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+    <input type="number" name="age" placeholder="Age" class="border px-3 py-2 rounded" required>
+    <input type="number" name="sex" placeholder="Sex (1=Male, 0=Female)" class="border px-3 py-2 rounded" required>
+    <input type="number" name="cp" placeholder="Chest Pain Type (0–3)" class="border px-3 py-2 rounded" required>
+    <input type="number" name="trestbps" placeholder="Resting BP" class="border px-3 py-2 rounded" required>
+    <input type="number" name="chol" placeholder="Cholesterol" class="border px-3 py-2 rounded" required>
+    <input type="number" name="fbs" placeholder="Fasting Sugar (1/0)" class="border px-3 py-2 rounded" required>
+    <input type="number" name="thalach" placeholder="Max Heart Rate" class="border px-3 py-2 rounded" required>
+    <input type="number" name="exang" placeholder="Exercise Angina (1/0)" class="border px-3 py-2 rounded" required>
+
+    <button class="md:col-span-2 bg-black text-white py-2 rounded hover:bg-gray-800">
+      Predict Heart Disease
+    </button>
+
+  </form>
+</div>
+{% endblock %}
